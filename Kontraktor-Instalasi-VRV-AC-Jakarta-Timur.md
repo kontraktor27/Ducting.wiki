@@ -2,7 +2,7 @@
 
 Lalu apa itu AC VRV? Variable Refrigerant Volume (VRV) merupakan suatu perangkat teknologi yang telah dilengkapi CPU beserta kompressor inverter, sehingga bisa mengatur waktu dan temperatur AC yang dikehendaki, melalui komputerisasi. Sistem tersebut tidak hanya memudahkan Anda dalam mengontrol AC, tapi juga teknisi saat melakukan perbaikan atau mencari letak kerusakannya. 
 
-![https://lh4.googleusercontent.com/YcrWJdcOBlHq7CsFT-L0yf3GScyXqSNCLw1MIM_wpfog5eY4cM5YposgVqGoSk-y1LfHwg73HSRj6zCO1ZL5OeLJ7e1nU9nokWWAoU6g3duERAeLZ8s=w1075](https://lh4.googleusercontent.com/YcrWJdcOBlHq7CsFT-L0yf3GScyXqSNCLw1MIM_wpfog5eY4cM5YposgVqGoSk-y1LfHwg73HSRj6zCO1ZL5OeLJ7e1nU9nokWWAoU6g3duERAeLZ8s=w1075)
+![https://1.bp.blogspot.com/-7iorYSbAaUQ/WouH3-rL5zI/AAAAAAAACbA/KZr8vvMAF6YzdZn8Exk_JJJH9ZWKQwVLQCLcBGAs/s400/pasang%2Bcamera%2Bcctv%2Bpabx%2Balarm%2Brumah%2Blistrik%2Bups%2Bducting%2Bac%2Bkabel%2Bdata%2Bmekanikal%2Belektrikal%2Bpanel%2Bmaker%2Bgenset%2Bkontrol.jpg](https://1.bp.blogspot.com/-7iorYSbAaUQ/WouH3-rL5zI/AAAAAAAACbA/KZr8vvMAF6YzdZn8Exk_JJJH9ZWKQwVLQCLcBGAs/s400/pasang%2Bcamera%2Bcctv%2Bpabx%2Balarm%2Brumah%2Blistrik%2Bups%2Bducting%2Bac%2Bkabel%2Bdata%2Bmekanikal%2Belektrikal%2Bpanel%2Bmaker%2Bgenset%2Bkontrol.jpg)
 
 Tekanan freon pada mesin pendingin, yang cenderung berubah-ubah memiliki dampak positif bagi kebutuhan pasokan listrik Anda. Pasalnya, AC VRV tersebut bisa menghemat 50% dari jenis AC generasi sebelumnya, disebabkan oleh adanya teknologi inverter yang sudah terpasang di dalamnya. [http://www.kontraktor.solutions/](http://www.kontraktor.solutions/) 
 
