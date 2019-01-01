@@ -4,13 +4,13 @@ Air pada sebuah sistem tata udara di perlukan sebagai sebuah media penukar pada 
 
 Water Chiller dan juga water coil pada sebuah sistem chilled water ( Air Cooled Condenser mau pun Water Cooled condenser ), Water CooledCondenser dan juga cooling tower pada sebuah sistem cooled water , Sistem makeup water , Drain . Dimana sebuah pemipaan di perlukan sebagai sebuah penghubung dan juga mendistribusikan sebuah air pada sebuah peralatan di atas itu. Jaringan pada Pipa air yg di pakai menurut aliran nya dapat di bagi menjadi 2 jenis yakni:
 
-**[http://finalpartings.com/harga-jasa-pemasangan-ducting/](jasa pemasangan ducting)**
+**[jasa pemasangan ducting](http://finalpartings.com/harga-jasa-pemasangan-ducting/)**
 
 1. Jenis Satu Aliran ( Once through Type) di mana air yg masuk ke dalam sebuah pipa air pendingin sesudah di gunakan langsung di buang saja.
 
 2. Jenis Sirkulasi ( Recirculating Types)  di mana air yg pendingin yg telah di gunakan tak dibuang melainkan juga di sirkulasikan kembali. Sebuah Jaringan Pipa air yg di pakai menurut jenis system sirkuitnya di bagi menjadi 2 jenis lagi yaitu :
 
-**[http://finalpartings.com/jasa-pembuatan-ducting-ac-dan-exhaust/](jasa pembuatan ducting ac dan exhaust)**
+**[jasa pembuatan ducting ac dan exhaust](http://finalpartings.com/jasa-pembuatan-ducting-ac-dan-exhaust/)**
 
 ·         Jenis Sistem Sirkuit terbuka ( Open System) cooling tower didalam hal ini dimana sebuah air pendingin dapat berhubungan dengan sebuah udara atmosfir. Contohnya pada sebuah sistem pipa air pendingin yg menghubungkan sebuah kondensor.
 
