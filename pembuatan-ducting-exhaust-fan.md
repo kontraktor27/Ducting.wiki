@@ -6,7 +6,7 @@ Buat anda semua yang baru saja awal kali mendengar istilah kata ducting sudah pa
 
 Buat kita yg telah mengetahui dan juga melihat serta memahami fungsi atau manfaat dari ducting tentu gak akan merasa asing lagi dgn istilah " ducting ", namun jika teman-teman kita yang background pekerjaan-nya bukan dibidang tehnik terutama HVAC tentu nanti akan merasa asing waktu kita bilang " saya yaitu seorang pekerja ducting ", pasti teman kita itu nanti akan bertanya " apa sih itu ducting ??".
 
-[http://finalpartings.com/jasa-pembuatan-ducting-ac-dan-exhaust/](http://finalpartings.com/jasa-pembuatan-ducting-ac-dan-exhaust/)
+**[jasa instalasi ducting](http://finalpartings.com/harga-jasa-pemasangan-ducting/)**
 
 Mari disini kita bahas bersama secara selesai. Secara umum ducting ialah sebuah benda yang berwujud square atau kotak dan spiral atau jua round yang berguna sebagai media buat mengalokasikan fluida yangg bersifat udara dari sebuah tempat ke wadah yang lain.
 
